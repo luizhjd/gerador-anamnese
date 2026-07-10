@@ -1,8 +1,31 @@
-# 🏥 Gerador de Anamnese Médica - Beta
+# 🎓 TribeMD Digimed Academy
 
-Aplicação web para gerar anamneses médicas detalhadas usando Inteligência Artificial.
+Plataforma de treinamento para representantes da indústria farmacêutica, com trilhas de hard skills e soft skills por função e cenários de simulação prontos para integração com os avatares de treinamento TribeMD.
 
 ![Logo TribeMD](client/public/tribemd-logo.png)
+
+---
+
+## 🧭 Trilhas de formação
+
+| Trilha | Função | Módulos |
+| --- | --- | --- |
+| Fundamentos da Indústria Farmacêutica | Todas as funções | 5 |
+| Representante de PDV | Ponto de Venda / Trade | 6 |
+| Representante Hospitalar | Área Hospitalar / Institucional | 5 |
+| MSL — Medical Science Liaison | Medical Affairs / Campo Científico | 5 |
+| Gerente Médico | Medical Affairs / Liderança | 5 |
+| Soft Skills Transversais | Todas as funções | 5 |
+
+Cada módulo traz objetivos de aprendizagem, lições estruturadas e um **cenário de simulação com avatar** (persona, contexto, objetivo, desafios e critérios de avaliação), exportável em JSON pelos botões "Copiar cenário" e "Baixar .json" na página do módulo — pronto para plugar na área de avatares de treinamento TribeMD.
+
+**Rotas principais:** `/` (trilhas), `/trilha/:id`, `/trilha/:id/modulo/:id`, `/competencias` (matriz de competências) e `/anamnese` (gerador de anamnese original, preservado abaixo).
+
+---
+
+# 🏥 Gerador de Anamnese Médica - Beta
+
+Aplicação web para gerar anamneses médicas detalhadas usando Inteligência Artificial. Disponível na rota `/anamnese`.
 
 ---
 

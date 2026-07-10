@@ -4,12 +4,21 @@ import NotFound from "@/pages/NotFound";
 import { Route, Switch } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
+import CompetenciasPage from "./pages/CompetenciasPage";
+import Dashboard from "./pages/Dashboard";
 import Home from "./pages/Home";
+import ModuloPage from "./pages/ModuloPage";
+import TrilhaPage from "./pages/TrilhaPage";
 
 function Router() {
   return (
     <Switch>
-      <Route path={"/"} component={Home} />
+      <Route path={"/"} component={Dashboard} />
+      <Route path={"/trilha/:trilhaId"} component={TrilhaPage} />
+      <Route path={"/trilha/:trilhaId/modulo/:moduloId"} component={ModuloPage} />
+      <Route path={"/competencias"} component={CompetenciasPage} />
+      {/* Gerador de anamnese original, preservado */}
+      <Route path={"/anamnese"} component={Home} />
       <Route path={"/404"} component={NotFound} />
       {/* Final fallback route */}
       <Route component={NotFound} />
