@@ -1,19 +1,23 @@
 import {
   Building2,
   GraduationCap,
+  HeartPulse,
   Microscope,
   Stethoscope,
   Store,
+  Target,
   Users,
   type LucideIcon,
 } from "lucide-react";
 
 const ICONES: Record<string, LucideIcon> = {
   GraduationCap,
+  HeartPulse,
   Store,
   Building2,
   Microscope,
   Stethoscope,
+  Target,
   Users,
 };
 

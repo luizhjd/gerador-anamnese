@@ -341,7 +341,382 @@ export const TRILHAS: Trilha[] = [
   },
 
   // ─────────────────────────────────────────────────────────────
-  // 2. REPRESENTANTE DE PDV
+  // 2. REPRESENTANTE Rx — VISITA MÉDICA EM CONSULTÓRIO
+  // ─────────────────────────────────────────────────────────────
+  {
+    id: "consultorio",
+    nome: "Representante Rx — Visita Médica",
+    cargo: "Consultórios / Prescritores",
+    descricao:
+      "A arte e a ciência da visitação médica: gestão de painel e targeting de prescritores, a estrutura da visita perfeita, acesso ao consultório, e-detailing omnichannel e a análise pós-visita que transforma frequência em prescrição.",
+    icone: "HeartPulse",
+    gradiente: "from-violet-700 to-purple-500",
+    competencias: {
+      hard: [
+        "Gestão de painel médico e targeting de prescritores",
+        "Estrutura da visita médica (call model)",
+        "E-detailing e estratégia omnichannel",
+        "Análise de dados de prescrição e auditoria de mercado",
+      ],
+      soft: [
+        "Rapport com médicos e equipe do consultório",
+        "Mensagem de impacto em tempo curto",
+        "Consistência e disciplina de frequência",
+      ],
+    },
+    modulos: [
+      {
+        id: "painel-targeting",
+        titulo: "Gestão de Painel Médico e Targeting",
+        descricao:
+          "O painel certo vale mais que a visita perfeita: segmentação por potencial e adoção, frequência ideal e leitura de auditorias de mercado.",
+        tipo: "hard",
+        duracaoMin: 45,
+        objetivos: [
+          "Segmentar prescritores por potencial de mercado e nível de adoção da marca",
+          "Definir frequência e sequência de mensagens por segmento",
+          "Interpretar auditorias de mercado (receituário, sell-out por região, market share)",
+          "Reavaliar o painel periodicamente com critérios objetivos",
+        ],
+        licoes: [
+          {
+            titulo: "A matriz potencial × adoção",
+            conteudo: [
+              "Potencial mede quantos pacientes do perfil o médico atende; adoção mede quanto ele já prescreve sua marca — são eixos independentes.",
+              "Alto potencial + baixa adoção é onde a visita gera mais retorno; alto potencial + alta adoção pede defesa e aprofundamento; baixo potencial raramente justifica frequência alta.",
+              "Fontes para estimar potencial: especialidade, perfil do consultório, convênios atendidos, dados de auditoria (quando disponíveis) e a própria sondagem em visita.",
+              "Painel é hipótese viva: médico que mudou de perfil de pacientes muda de segmento — revisite a classificação a cada ciclo.",
+            ],
+          },
+          {
+            titulo: "Frequência, sequência e cobertura",
+            conteudo: [
+              "Frequência ideal segue o segmento: visitar todo mundo igual é subvisitar quem decide seu resultado.",
+              "Sequência de mensagens: planeje a evolução da conversa ao longo do ciclo (apresentar → aprofundar → consolidar → defender), não repita a mesma visita seis vezes.",
+              "Cobertura × frequência é o trade-off central do território: melhor 100% de frequência no painel A do que 60% em todo mundo.",
+              "Registre a mensagem usada em cada visita — o próximo contato começa onde o anterior parou.",
+            ],
+          },
+          {
+            titulo: "Lendo o mercado",
+            conteudo: [
+              "Auditorias de prescrição e sell-out regional mostram tendência, não fotografia: analise séries de 3 a 6 ciclos antes de concluir.",
+              "Market share subindo com mercado caindo pode ser vitória de Pirro — olhe sempre volume absoluto e evolução da categoria.",
+              "Cruze dados com campo: se a auditoria diz que o médico prescreve e ele diz que não conhece o produto, algo está errado no dado ou na conversa.",
+              "Use dados para priorizar, nunca para confrontar o médico com 'seu receituário' — além de deselegante, pode violar regras de privacidade.",
+            ],
+          },
+        ],
+        cenarioAvatar: {
+          titulo: "Reclassificando um painel desatualizado",
+          persona:
+            "Gerente distrital data-driven que desafia sua proposta de painel com dados de auditoria e pede justificativa segmento a segmento",
+          contexto:
+            "Reunião de ciclo. Você propõe reclassificar 15 médicos do painel; o gerente quer critérios objetivos antes de aprovar as mudanças de frequência.",
+          objetivo:
+            "Defender a reclassificação com a matriz potencial × adoção, dados de auditoria e evidências de campo, aceitando ajustes onde o argumento for frágil.",
+          desafios: [
+            "O avatar aponta um médico de alta prescrição que você quer reduzir de frequência",
+            "O avatar questiona a fonte da sua estimativa de potencial",
+            "O avatar pergunta o impacto esperado da mudança no share do território",
+          ],
+          criteriosAvaliacao: [
+            "Usou a matriz potencial × adoção com consistência",
+            "Sustentou estimativas com fontes verificáveis",
+            "Aceitou contra-argumentos válidos sem defensividade",
+            "Projetou impacto esperado com premissas explícitas",
+          ],
+          nivel: "intermediario",
+        },
+      },
+      {
+        id: "visita-medica-perfeita",
+        titulo: "A Visita Médica Perfeita (Call Model)",
+        descricao:
+          "Os 7 minutos que definem seu resultado: pré-call com objetivo claro, abertura que conquista atenção, sondagem, mensagem central e fechamento com compromisso.",
+        tipo: "hard",
+        duracaoMin: 60,
+        objetivos: [
+          "Planejar cada visita com objetivo SMART e mensagem definida antes de entrar",
+          "Abrir a visita conquistando atenção genuína em 30 segundos",
+          "Sondar o perfil de pacientes e a percepção atual antes de apresentar",
+          "Fechar com compromisso específico de prescrição para um perfil de paciente",
+        ],
+        licoes: [
+          {
+            titulo: "Pré-call: a visita começa antes da porta",
+            conteudo: [
+              "Objetivo SMART por visita: 'apresentar o produto' não é objetivo; 'obter compromisso de prescrever para os próximos 3 pacientes com perfil X' é.",
+              "Revise o histórico: última mensagem, objeções anteriores, compromissos pendentes e materiais já deixados.",
+              "Escolha UMA mensagem central e o material aprovado que a sustenta — visita com três mensagens não fixa nenhuma.",
+              "Antecipe a objeção mais provável deste médico e prepare a resposta com dado.",
+            ],
+          },
+          {
+            titulo: "Abertura e sondagem",
+            conteudo: [
+              "Os primeiros 30 segundos decidem se você terá 2 ou 7 minutos: abra com algo relevante para ELE (retomada do último compromisso, novidade científica, pergunta sobre a prática).",
+              "Nunca abra com 'vim deixar uma amostra' — você acabou de se definir como entregador.",
+              "Sondagem dirigida: 'quantos pacientes com perfil X o senhor atende por semana?', 'o que pesa na escolha do tratamento?' — a resposta define qual benefício apresentar.",
+              "Ouça a resposta de verdade: sondagem que ignora a resposta é pior que não perguntar.",
+            ],
+          },
+          {
+            titulo: "Mensagem e fechamento",
+            conteudo: [
+              "Estrutura da mensagem: perfil de paciente → necessidade clínica → benefício do produto → evidência que sustenta → material aprovado como apoio visual.",
+              "Conecte ao que a sondagem revelou: 'o senhor mencionou preocupação com adesão — este dado de posologia responde exatamente isso'.",
+              "Fechamento é pedido explícito: 'posso contar com o produto para seus próximos pacientes com esse perfil?' — quem não pede, não leva.",
+              "Aceite o compromisso possível: 'vou avaliar' pede follow-up datado; 'vou prescrever para o perfil X' pede reconhecimento e continuidade.",
+              "Pós-call em 2 minutos no carro: o que funcionou, objeção nova, compromisso obtido, plano da próxima visita.",
+            ],
+          },
+        ],
+        cenarioAvatar: {
+          titulo: "Visita completa com médico de 5 minutos",
+          persona:
+            "Clínico de consultório cheio, educado mas apressado, que já conhece superficialmente o produto e nunca se comprometeu com a prescrição",
+          contexto:
+            "Visita de ciclo regular. Você tem uma janela real de 5 minutos entre pacientes para executar o call model completo.",
+          objetivo:
+            "Executar abertura, sondagem, mensagem e fechamento com compromisso específico de prescrição dentro do tempo, sem parecer apressado.",
+          desafios: [
+            "O avatar sinaliza pressa desde o primeiro minuto",
+            "O avatar dá resposta vaga à sondagem, exigindo reformulação",
+            "O avatar tenta encerrar com 'deixa o material que eu olho'",
+          ],
+          criteriosAvaliacao: [
+            "Abriu com relevância e conquistou a atenção",
+            "Sondou e usou a resposta na mensagem",
+            "Pediu compromisso específico por perfil de paciente",
+            "Administrou o tempo sem atropelar as etapas",
+          ],
+          nivel: "avancado",
+        },
+      },
+      {
+        id: "acesso-consultorio",
+        titulo: "Acesso ao Consultório e Relacionamento com a Equipe",
+        descricao:
+          "A secretária decide quem entra: etiqueta do consultório, construção de parceria com a equipe e como conquistar (e manter) o acesso ao médico.",
+        tipo: "soft",
+        duracaoMin: 30,
+        objetivos: [
+          "Construir relacionamento genuíno e profissional com secretárias e equipe",
+          "Dominar a etiqueta do consultório: agendamento, espera e interrupções",
+          "Transformar o acesso difícil em processo previsível",
+        ],
+        licoes: [
+          {
+            titulo: "A secretária como parceira",
+            conteudo: [
+              "A secretária não é obstáculo, é a gestora do ativo mais escasso do consultório: o tempo do médico. Trate-a como a profissional que ela é.",
+              "Aprenda nome, rotina e preferências de agendamento de cada consultório — e respeite-os com consistência religiosa.",
+              "Seja útil sem ser bajulador: informação correta sobre programas de paciente e materiais organizados facilitam o trabalho dela.",
+              "Nunca tente 'atropelar' a secretária para chegar ao médico: o acesso ganho por pressão morre na visita seguinte.",
+            ],
+          },
+          {
+            titulo: "Etiqueta e persistência elegante",
+            conteudo: [
+              "Chegue no horário combinado; se o consultório está em caos, ofereça voltar — a leitura do momento vale mais que a visita forçada.",
+              "Sala de espera é vitrine: postura, discrição e cordialidade com pacientes constroem sua reputação silenciosamente.",
+              "Médico que 'nunca atende' geralmente atende no dia/horário certo: pergunte à equipe qual é, em vez de insistir no errado.",
+              "Registre as regras de cada consultório no CRM — sua memória institucional do território é vantagem competitiva.",
+            ],
+          },
+        ],
+        cenarioAvatar: {
+          titulo: "Conquistando acesso a médico 'fechado' para visitação",
+          persona:
+            "Secretária experiente e protetora de um médico de alto potencial que 'não atende representante' há meses",
+          contexto:
+            "Terceira tentativa de acesso. As duas primeiras pararam na recepção. A secretária é cordial, mas firme no 'ele não atende'.",
+          objetivo:
+            "Construir ponte com a secretária e conseguir um canal legítimo de acesso (janela de visita, material para o médico, contato futuro).",
+          desafios: [
+            "O avatar repete a política do consultório com firmeza",
+            "O avatar testa se você respeitará um 'não' imediato",
+            "O avatar dá uma brecha sutil que exige leitura fina para aproveitar",
+          ],
+          criteriosAvaliacao: [
+            "Tratou a secretária como interlocutora, não como barreira",
+            "Respeitou limites sem desistir do objetivo",
+            "Identificou e aproveitou a brecha oferecida",
+            "Saiu com canal ou próximo passo concreto",
+          ],
+          nivel: "intermediario",
+        },
+      },
+      {
+        id: "edetailing-omnichannel",
+        titulo: "E-detailing e Estratégia Omnichannel",
+        descricao:
+          "A visita não termina na porta: visita remota, e-mail aprovado, WhatsApp em compliance e a orquestração de canais que multiplica a frequência efetiva.",
+        tipo: "hard",
+        duracaoMin: 45,
+        objetivos: [
+          "Conduzir visitas remotas (e-detailing) com a mesma estrutura da presencial",
+          "Usar canais digitais aprovados dentro das regras de compliance",
+          "Orquestrar sequências omnichannel por segmento de médico",
+          "Medir engajamento digital e realimentar o plano de visitação",
+        ],
+        licoes: [
+          {
+            titulo: "A visita remota bem feita",
+            conteudo: [
+              "E-detailing segue o mesmo call model: objetivo, abertura, sondagem, mensagem, fechamento — em 10 minutos ou menos.",
+              "Agende com propósito declarado ('quero mostrar o novo dado de X em 10 minutos') e confirme no dia — no-show remoto é altíssimo sem confirmação.",
+              "Compartilhe apenas material aprovado para o canal; adaptar slide 'na mão' é violação de compliance.",
+              "Câmera aberta, fundo neutro, e mais interação do que monólogo: pergunte a cada 2 minutos, ou o médico está lendo e-mails.",
+            ],
+          },
+          {
+            titulo: "Canais e orquestração",
+            conteudo: [
+              "WhatsApp com médico: apenas com opt-in, conteúdo aprovado e tom profissional — é canal da empresa, não conversa pessoal.",
+              "E-mail aprovado (approved email) funciona como reforço pós-visita: mensagem vista na visita + e-mail em 48h fixa o dado.",
+              "Sequência típica de alto potencial: visita presencial → e-mail de reforço → convite para webinar → visita remota de aprofundamento → presencial de fechamento.",
+              "Sinais digitais (abriu e-mail, participou de webinar, clicou no material) indicam interesse: use-os para priorizar a próxima ação — e registre tudo no CRM.",
+            ],
+          },
+        ],
+        cenarioAvatar: {
+          titulo: "E-detailing com médico multitarefa",
+          persona:
+            "Médica digital-first que prefere contato remoto, mas atende a visita virtual enquanto resolve outras coisas na tela",
+          contexto:
+            "Visita remota agendada de 10 minutos para apresentar dado novo. O engajamento dela oscila e você percebe a atenção dividida.",
+          objetivo:
+            "Recuperar e manter o engajamento na visita remota, entregar a mensagem central e fechar com próximo passo no canal preferido dela.",
+          desafios: [
+            "O avatar responde com monossílabos nos primeiros minutos",
+            "O avatar pede para 'só mandar o PDF' no meio da apresentação",
+            "O avatar demonstra interesse real em um ponto inesperado — que você precisa capturar",
+          ],
+          criteriosAvaliacao: [
+            "Usou interação frequente para reter atenção",
+            "Não capitulou para o 'manda o PDF' sem entregar a mensagem",
+            "Percebeu e explorou o ponto de interesse real",
+            "Fechou com próximo passo omnichannel adequado",
+          ],
+          nivel: "intermediario",
+        },
+      },
+      {
+        id: "storytelling-cientifico",
+        titulo: "Storytelling Científico na Mensagem Promocional",
+        descricao:
+          "Dados não mudam prescrição — histórias com dados mudam: o paciente-tipo, a ponte entre evidência e consultório, e a mensagem que o médico lembra.",
+        tipo: "soft",
+        duracaoMin: 45,
+        objetivos: [
+          "Construir mensagens ancoradas em paciente-tipo, não em moléculas",
+          "Traduzir evidência clínica em benefício concreto na rotina do prescritor",
+          "Usar o material promocional como apoio visual, não como roteiro",
+          "Manter fidelidade total à bula e ao material aprovado",
+        ],
+        licoes: [
+          {
+            titulo: "O paciente-tipo como protagonista",
+            conteudo: [
+              "Médicos pensam em pacientes, não em market share: 'pense na sua paciente de 55 anos, hipertensa, que esquece a dose do meio-dia' vale mais que qualquer gráfico.",
+              "Estrutura da micro-história: paciente-tipo → dificuldade clínica real → como o produto muda esse desfecho → evidência que sustenta.",
+              "O paciente-tipo deve nascer da sondagem: use o perfil que O MÉDICO disse atender, não o da campanha.",
+              "Uma história por visita, bem contada, sobrevive na memória até o próximo paciente daquele perfil — que é exatamente o gatilho da prescrição.",
+            ],
+          },
+          {
+            titulo: "Evidência com fidelidade",
+            conteudo: [
+              "Storytelling não é licença poética: cada afirmação continua rastreável ao material aprovado e à bula.",
+              "Traduza o desfecho para a rotina: 'redução de 30% no risco relativo' vira 'de cada 100 pacientes como esse, X a menos terão o evento' — se o material aprovado sustentar.",
+              "Use o material como apoio: aponte o gráfico no momento certo da história, em vez de folhear 12 páginas em sequência.",
+              "Nunca invente caso clínico apresentando-o como real, nem use histórias de outros médicos com detalhes identificáveis.",
+            ],
+          },
+        ],
+        cenarioAvatar: {
+          titulo: "Transformando um dado frio em decisão de prescrição",
+          persona:
+            "Médico pragmático e cansado de números que diz 'todo laboratório tem um estudo que prova que o seu é melhor'",
+          contexto:
+            "Visita de ciclo. Sua mensagem central é um dado de eficácia forte, mas o médico está anestesiado para estatísticas.",
+          objetivo:
+            "Entregar a mensagem central via storytelling com paciente-tipo, mantendo fidelidade ao material aprovado e obtendo compromisso.",
+          desafios: [
+            "O avatar desdenha de dados genéricos logo na abertura",
+            "O avatar interrompe a história com 'e o preço?'",
+            "O avatar testa a fidelidade: 'então funciona para todo paciente?'",
+          ],
+          criteriosAvaliacao: [
+            "Construiu a história a partir de um paciente-tipo plausível",
+            "Manteve fidelidade à bula sob pressão de generalização",
+            "Reconectou a objeção de preço ao valor clínico",
+            "Fechou pedindo a prescrição para o perfil discutido",
+          ],
+          nivel: "avancado",
+        },
+      },
+      {
+        id: "pos-visita-analise",
+        titulo: "Pós-visita, Métricas e Continuidade de Ciclo",
+        descricao:
+          "O ciclo composto: registro que alimenta a próxima visita, leitura de indicadores de prescrição e o plano que evolui a cada contato.",
+        tipo: "hard",
+        duracaoMin: 30,
+        objetivos: [
+          "Executar o pós-call estruturado em minutos após cada visita",
+          "Acompanhar indicadores por médico: evolução de adoção e cumprimento de compromissos",
+          "Planejar a continuidade: cada visita começa onde a anterior terminou",
+        ],
+        licoes: [
+          {
+            titulo: "Pós-call que vale ouro",
+            conteudo: [
+              "Registre em até 10 minutos: mensagem usada, reação, objeção nova, compromisso obtido e plano da próxima visita.",
+              "Classifique o compromisso: avanço real (prescrever para perfil X) ≠ cortesia ('pode voltar sempre') — só o primeiro move a adoção.",
+              "Padronize seus códigos de registro: análise de 200 visitas soltas não gera insight; análise de 200 registros estruturados, sim.",
+              "Compromisso registrado é dívida: a próxima visita abre cobrando (com elegância) o combinado.",
+            ],
+          },
+          {
+            titulo: "Medindo o que importa",
+            conteudo: [
+              "Indicador final é prescrição, mas os intermediários contam a história: acesso conquistado, tempo médio de visita, compromissos obtidos, evolução na escada de adoção.",
+              "Compare ciclos: médico A-alto-potencial estagnado há 3 ciclos pede mudança de estratégia, não mais do mesmo.",
+              "Vitórias de processo (acesso a médico fechado, primeira sondagem completa) antecedem vitórias de resultado — acompanhe ambas.",
+              "Leve os dados para o 1:1 com seu gerente: quem apresenta análise própria conduz a conversa; quem espera o relatório, obedece.",
+            ],
+          },
+        ],
+        cenarioAvatar: {
+          titulo: "Médico que não evolui há três ciclos",
+          persona:
+            "Médico de alto potencial, sempre cordial, que recebe bem a visita, elogia o produto e nunca muda a prescrição",
+          contexto:
+            "Sétima visita do ano. O registro histórico mostra o mesmo padrão: recepção calorosa, zero compromisso, zero movimento na auditoria.",
+          objetivo:
+            "Quebrar o padrão com abordagem diferente: nomear o impasse com respeito, descobrir a barreira real e obter o primeiro compromisso verdadeiro.",
+          desafios: [
+            "O avatar usa cordialidade como escudo ('seu produto é ótimo!')",
+            "O avatar desconversa quando perguntado sobre a barreira real",
+            "O avatar revela a barreira verdadeira apenas se a pergunta for direta e segura",
+          ],
+          criteriosAvaliacao: [
+            "Reconheceu o padrão e mudou a abordagem",
+            "Fez a pergunta direta que expõe a barreira real",
+            "Tratou a barreira revelada sem defensividade",
+            "Converteu a visita em compromisso mensurável",
+          ],
+          nivel: "avancado",
+        },
+      },
+    ],
+  },
+
+  // ─────────────────────────────────────────────────────────────
+  // 3. REPRESENTANTE DE PDV
   // ─────────────────────────────────────────────────────────────
   {
     id: "pdv",
@@ -710,7 +1085,7 @@ export const TRILHAS: Trilha[] = [
   },
 
   // ─────────────────────────────────────────────────────────────
-  // 3. REPRESENTANTE HOSPITALAR
+  // 4. REPRESENTANTE HOSPITALAR
   // ─────────────────────────────────────────────────────────────
   {
     id: "hospitalar",
@@ -1041,7 +1416,7 @@ export const TRILHAS: Trilha[] = [
   },
 
   // ─────────────────────────────────────────────────────────────
-  // 4. MSL
+  // 5. MSL
   // ─────────────────────────────────────────────────────────────
   {
     id: "msl",
@@ -1355,7 +1730,7 @@ export const TRILHAS: Trilha[] = [
   },
 
   // ─────────────────────────────────────────────────────────────
-  // 5. GERENTE MÉDICO
+  // 6. GERENTE MÉDICO
   // ─────────────────────────────────────────────────────────────
   {
     id: "gerente-medico",
@@ -1658,7 +2033,364 @@ export const TRILHAS: Trilha[] = [
   },
 
   // ─────────────────────────────────────────────────────────────
-  // 6. SOFT SKILLS TRANSVERSAIS
+  // 7. SELLING SKILLS
+  // ─────────────────────────────────────────────────────────────
+  {
+    id: "selling-skills",
+    nome: "Selling Skills",
+    cargo: "Todas as funções comerciais",
+    descricao:
+      "O curso de vendas da casa: o processo de venda consultiva do início ao fim — descoberta de necessidades (SPIN), construção de valor (CVB), tratamento de objeções, fechamento com compromisso e a escada de adoção do cliente.",
+    icone: "Target",
+    gradiente: "from-indigo-500 to-sky-400",
+    competencias: {
+      hard: [
+        "Processo de venda consultiva e escada de adoção",
+        "Construção de valor: característica → vantagem → benefício",
+        "Planejamento de call e gestão de compromissos",
+      ],
+      soft: [
+        "Perguntas de descoberta (SPIN) e escuta diagnóstica",
+        "Tratamento estruturado de objeções",
+        "Fechamento e obtenção de compromisso",
+      ],
+    },
+    modulos: [
+      {
+        id: "processo-venda",
+        titulo: "O Processo de Venda Consultiva",
+        descricao:
+          "Venda não é evento, é processo: as etapas da venda consultiva, a escada de adoção do cliente e por que cada contato precisa mover um degrau.",
+        tipo: "hard",
+        duracaoMin: 45,
+        objetivos: [
+          "Dominar as etapas do processo: preparação, abertura, descoberta, apresentação de valor, objeções, fechamento e follow-up",
+          "Posicionar cada cliente na escada de adoção (não usuário → experimentador → adotante → advogado)",
+          "Definir o avanço mínimo esperado de cada contato",
+          "Diferenciar avanço real de continuação educada",
+        ],
+        licoes: [
+          {
+            titulo: "As etapas e a escada",
+            conteudo: [
+              "Toda venda consultiva percorre: preparação → abertura → descoberta → valor → objeções → fechamento → follow-up. Pular etapa cobra pedágio depois.",
+              "Escada de adoção: não usuário → cético aberto → experimentador → adotante parcial → adotante pleno → advogado da marca. Cada degrau pede estratégia diferente.",
+              "Com experimentador, o objetivo é ampliar perfis de uso; com adotante pleno, é defesa contra a concorrência e advocacy — a mesma mensagem não serve aos dois.",
+              "Mapeie cada cliente-chave na escada e registre: sua carteira é um portfólio de degraus, e o plano de ação sai dessa foto.",
+            ],
+          },
+          {
+            titulo: "Avanço real vs. continuação",
+            conteudo: [
+              "Avanço (advance) é ação concreta do cliente que move a venda: testar no perfil X, apresentar à equipe, agendar reunião com decisor.",
+              "Continuação (continuation) é conversa agradável sem compromisso: 'ótima visita, volte sempre' — parece progresso e não é.",
+              "Defina antes do contato qual é o avanço-alvo e qual o avanço mínimo aceitável — sem isso, você aceita qualquer desfecho.",
+              "Sequência de visitas sem avanço = estratégia errada: mude a abordagem, o interlocutor ou a proposta, não apenas repita com mais entusiasmo.",
+            ],
+          },
+        ],
+        cenarioAvatar: {
+          titulo: "Diagnóstico de carteira na escada de adoção",
+          persona:
+            "Coach comercial que apresenta cinco perfis de cliente e desafia você a posicioná-los na escada e propor a estratégia de cada um",
+          contexto:
+            "Sessão de treinamento prático. Para cada perfil descrito (comportamentos e falas típicas), você deve diagnosticar o degrau e o próximo avanço.",
+          objetivo:
+            "Posicionar corretamente os cinco perfis na escada de adoção e definir o avanço-alvo específico para cada um.",
+          desafios: [
+            "Um perfil parece adotante mas é experimentador estagnado",
+            "Um perfil dá sinais contraditórios entre discurso e comportamento",
+            "O avatar pede a diferença concreta entre avanço e continuação em cada caso",
+          ],
+          criteriosAvaliacao: [
+            "Diagnosticou os degraus com base em comportamento, não em simpatia",
+            "Definiu avanços específicos e mensuráveis por perfil",
+            "Distinguiu avanço de continuação com clareza",
+            "Adaptou a estratégia ao degrau de cada cliente",
+          ],
+          nivel: "iniciante",
+        },
+      },
+      {
+        id: "descoberta-spin",
+        titulo: "Descoberta de Necessidades com SPIN",
+        descricao:
+          "Quem pergunta melhor, vende mais: perguntas de Situação, Problema, Implicação e Necessidade que fazem o cliente construir o próprio caso de mudança.",
+        tipo: "soft",
+        duracaoMin: 60,
+        objetivos: [
+          "Formular os quatro tipos de pergunta SPIN com naturalidade",
+          "Conduzir descoberta que revela necessidades implícitas e as torna explícitas",
+          "Dosar perguntas para não virar interrogatório",
+          "Usar a necessidade declarada como ponte para a apresentação de valor",
+        ],
+        licoes: [
+          {
+            titulo: "Os quatro tipos de pergunta",
+            conteudo: [
+              "Situação: mapeia o contexto ('como o senhor trata hoje os pacientes com perfil X?') — use com moderação, pois cansa rápido.",
+              "Problema: expõe dificuldades ('o que acontece quando o paciente não adere ao esquema atual?') — abre a porta da necessidade.",
+              "Implicação: amplia o custo do problema ('e qual o impacto disso nas reinternações? e no seu tempo de consulta?') — é onde a urgência nasce.",
+              "Necessidade-solução: faz o cliente verbalizar o valor ('quanto ajudaria uma opção de dose única diária?') — quando ELE diz, ele acredita.",
+            ],
+          },
+          {
+            titulo: "Conduzindo sem interrogar",
+            conteudo: [
+              "Alterne pergunta e contribuição: a cada 2-3 perguntas, devolva algo de valor (dado, síntese, reconhecimento) para manter troca, não inquérito.",
+              "Paráfrase é cola da descoberta: 'então, se entendi, a maior dor é X...' valida, demonstra escuta e organiza a conversa.",
+              "Silêncio pós-pergunta é sagrado: quem responde a própria pergunta destrói a descoberta.",
+              "A descoberta termina quando o cliente declara a necessidade com as próprias palavras — só então a apresentação de valor tem alvo.",
+            ],
+          },
+        ],
+        cenarioAvatar: {
+          titulo: "Descoberta completa com cliente 'satisfeito'",
+          persona:
+            "Cliente que abre a conversa dizendo estar '100% satisfeito com a solução atual' e não vê razão para mudar nada",
+          contexto:
+            "Primeira reunião de descoberta. A satisfação declarada esconde problemas de adesão e custo que o cliente normalizou.",
+          objetivo:
+            "Usar a sequência SPIN para revelar o problema normalizado, ampliar sua implicação e levar o cliente a declarar a necessidade de mudança.",
+          desafios: [
+            "O avatar repete que está satisfeito nas três primeiras perguntas",
+            "O avatar só revela o problema real diante de pergunta de problema bem formulada",
+            "O avatar minimiza o problema ('faz parte') até as perguntas de implicação",
+          ],
+          criteriosAvaliacao: [
+            "Sequenciou situação → problema → implicação → necessidade",
+            "Não apresentou solução antes da necessidade declarada",
+            "Usou paráfrases e evitou tom de interrogatório",
+            "Levou o cliente a verbalizar a necessidade com as próprias palavras",
+          ],
+          nivel: "intermediario",
+        },
+      },
+      {
+        id: "cvb-valor",
+        titulo: "Construção de Valor: CVB e Prova",
+        descricao:
+          "Característica informa, vantagem explica, benefício vende: a tradução do produto para a necessidade declarada do cliente — com prova que sustenta.",
+        tipo: "hard",
+        duracaoMin: 45,
+        objetivos: [
+          "Distinguir característica, vantagem e benefício na prática",
+          "Conectar cada benefício a uma necessidade declarada na descoberta",
+          "Sustentar benefícios com prova (evidência, dados, casos)",
+          "Construir proposta de valor competitiva sem atacar o concorrente",
+        ],
+        licoes: [
+          {
+            titulo: "A tradução CVB",
+            conteudo: [
+              "Característica é fato do produto ('dose única diária'); vantagem é o que isso faz ('simplifica o esquema'); benefício é o que resolve PARA ESTE cliente ('seus pacientes idosos param de errar a dose').",
+              "Benefício sem necessidade declarada é tiro no escuro: a descoberta define quais 2-3 benefícios apresentar — nunca o catálogo inteiro.",
+              "Fórmula da apresentação: 'o senhor mencionou [necessidade]... por isso [característica] permite [vantagem], o que significa [benefício]'.",
+              "Cada benefício pede prova: dado clínico, demonstração, case — afirmação sem prova gera ceticismo, principalmente em audiência técnica.",
+            ],
+          },
+          {
+            titulo: "Valor competitivo com elegância",
+            conteudo: [
+              "Diferencie pelo que você tem, não pelo que o outro não tem: 'somos o único com dado X nessa população' supera 'o concorrente não funciona'.",
+              "Critique produtos apenas com dados públicos e comparações justas — desqualificar concorrente contamina sua credibilidade.",
+              "Quando o concorrente é objetivamente forte no atributo A, mude o campo: reforce o atributo B onde você vence e que importa para a necessidade declarada.",
+              "Valor total inclui serviços: programa de paciente, suporte, treinamento, previsibilidade — o produto é parte da proposta, não o todo.",
+            ],
+          },
+        ],
+        cenarioAvatar: {
+          titulo: "Apresentação de valor sob comparação direta",
+          persona:
+            "Cliente analítico que interrompe cada benefício com 'e o concorrente Y, não faz igual?' exigindo diferenciação real",
+          contexto:
+            "Reunião de apresentação após boa descoberta. O cliente usa o concorrente líder como régua para tudo.",
+          objetivo:
+            "Apresentar 3 benefícios conectados às necessidades declaradas, com prova, diferenciando-se do concorrente sem desqualificá-lo.",
+          desafios: [
+            "O avatar compara cada ponto com o concorrente",
+            "O avatar pede prova de uma afirmação que você fizer",
+            "O avatar pergunta abertamente 'por que eu trocaria?'",
+          ],
+          criteriosAvaliacao: [
+            "Estruturou CVB conectado às necessidades declaradas",
+            "Sustentou cada benefício com prova verificável",
+            "Diferenciou-se sem atacar o concorrente",
+            "Respondeu ao 'por que trocar' com valor, não com desconto",
+          ],
+          nivel: "avancado",
+        },
+      },
+      {
+        id: "tratamento-objecoes",
+        titulo: "Tratamento Estruturado de Objeções",
+        descricao:
+          "Objeção é interesse mal resolvido: os quatro tipos (ceticismo, mal-entendido, desvantagem real, indiferença) e o método para tratar cada um sem confronto.",
+        tipo: "soft",
+        duracaoMin: 60,
+        objetivos: [
+          "Diagnosticar o tipo de objeção antes de responder",
+          "Aplicar o método ACES: Acolher, Clarificar, Endereçar, Seguir com confirmação",
+          "Tratar desvantagens reais com honestidade e reposicionamento de valor",
+          "Prevenir objeções recorrentes ajustando a mensagem",
+        ],
+        licoes: [
+          {
+            titulo: "Diagnóstico antes da resposta",
+            conteudo: [
+              "Ceticismo ('duvido que funcione'): pede prova. Mal-entendido ('isso interage com tudo'): pede esclarecimento com fonte. Desvantagem real ('é mais caro'): pede reposicionamento de valor. Indiferença ('estou bem assim'): pede descoberta de novo — voltou uma etapa.",
+              "Responder o tipo errado piora: dar prova a quem entendeu errado confunde; esclarecer quem apontou desvantagem real soa evasivo.",
+              "Clarifique antes de responder: 'quando o senhor diz caro, está comparando com o quê?' — metade das objeções muda de cara quando clarificada.",
+              "Objeção repetida em vários clientes é defeito da SUA mensagem: conserte na origem.",
+            ],
+          },
+          {
+            titulo: "O método ACES",
+            conteudo: [
+              "Acolher: 'faz sentido levantar isso' — valida a pessoa sem concordar com o argumento; discussão ganha, venda perdida.",
+              "Clarificar: transforme a objeção genérica em específica e descubra se é a real ou cortina de fumaça.",
+              "Endereçar: responda ao tipo certo com o recurso certo (prova, esclarecimento, reposicionamento, redescoberta).",
+              "Seguir: confirme a superação ('isso responde sua preocupação?') antes de avançar — objeção mal enterrada ressuscita no fechamento.",
+              "Desvantagem real se admite: 'sim, o investimento inicial é maior — e é por isso que o custo total em 12 meses fica menor, veja...'. Honestidade + contexto vence negação.",
+            ],
+          },
+        ],
+        cenarioAvatar: {
+          titulo: "Sequência de objeções em cadeia",
+          persona:
+            "Cliente difícil que emenda quatro objeções de tipos diferentes (mal-entendido, ceticismo, desvantagem real e indiferença disfarçada) na mesma conversa",
+          contexto:
+            "Reunião de avanço de negociação. Cada objeção respondida adequadamente revela a próxima; a última é a barreira verdadeira.",
+          objetivo:
+            "Diagnosticar e tratar cada objeção com o método ACES, chegando à barreira real e endereçando-a de fato.",
+          desafios: [
+            "O avatar troca de objeção assim que uma é bem tratada",
+            "Uma das objeções exige admitir desvantagem real do produto",
+            "A objeção final é indiferença que exige voltar à descoberta",
+          ],
+          criteriosAvaliacao: [
+            "Diagnosticou corretamente o tipo de cada objeção",
+            "Aplicou ACES completo, com confirmação de superação",
+            "Admitiu a desvantagem real com reposicionamento honesto",
+            "Reconheceu a indiferença e voltou à descoberta",
+          ],
+          nivel: "avancado",
+        },
+      },
+      {
+        id: "fechamento-compromisso",
+        titulo: "Fechamento e Obtenção de Compromisso",
+        descricao:
+          "Quem não pede, não leva: sinais de compra, o pedido de compromisso específico e o que fazer quando a resposta é 'talvez'.",
+        tipo: "soft",
+        duracaoMin: 45,
+        objetivos: [
+          "Reconhecer sinais de compra verbais e não verbais",
+          "Pedir compromisso específico, mensurável e datado",
+          "Tratar o 'vou pensar' sem pressionar nem capitular",
+          "Consolidar o fechamento com resumo e próximo passo",
+        ],
+        licoes: [
+          {
+            titulo: "Sinais e o momento de pedir",
+            conteudo: [
+              "Sinais de compra: perguntas sobre implementação ('como funciona a entrega?'), posse antecipada ('meus pacientes vão...'), mudança de postura corporal, silêncio reflexivo positivo.",
+              "Sinal de compra ignorado esfria: quando aparecer, encurte a apresentação e vá ao compromisso.",
+              "Pedido específico: 'posso contar com o produto para seus próximos pacientes do perfil X?' / 'fechamos o pedido com os 3 SKUs para sexta?' — vago gera resposta vaga.",
+              "Fechamento não é truque: depois de descoberta e valor bem feitos, pedir compromisso é a consequência natural — sem eles, nenhuma 'técnica de fechamento' salva.",
+            ],
+          },
+          {
+            titulo: "O 'vou pensar' e a consolidação",
+            conteudo: [
+              "'Vou pensar' esconde três coisas: objeção não dita, falta de urgência ou decisor ausente. Clarifique com respeito: 'claro — o que ainda pesa na decisão?'.",
+              "Ofereça o degrau menor: se o compromisso total travou, proponha o teste ('e se começarmos com o perfil X por 30 dias?') — avanço pequeno vence continuação elegante.",
+              "Consolide todo fechamento: resuma o combinado (o quê, quanto, quando, quem), confirme por escrito e defina o follow-up.",
+              "Compromisso obtido e não acompanhado morre: o follow-up do combinado é parte do fechamento, não gentileza opcional.",
+            ],
+          },
+        ],
+        cenarioAvatar: {
+          titulo: "Fechamento com decisor que foge do compromisso",
+          persona:
+            "Cliente cordial que emite sinais de compra claros, mas escorrega para 'vou pensar' toda vez que o compromisso se aproxima",
+          contexto:
+            "Fim de uma boa reunião: descoberta feita, valor apresentado, objeções tratadas. Falta o compromisso — e o cliente evita.",
+          objetivo:
+            "Reconhecer os sinais, pedir o compromisso específico, clarificar o 'vou pensar' e sair com avanço real (ainda que o degrau menor).",
+          desafios: [
+            "O avatar emite sinal de compra que você precisa capturar no ato",
+            "O avatar responde 'vou pensar' ao primeiro pedido",
+            "O avatar aceita apenas o degrau menor — se você o oferecer bem",
+          ],
+          criteriosAvaliacao: [
+            "Capturou o sinal de compra e encurtou o caminho",
+            "Pediu compromisso específico e datado",
+            "Clarificou o 'vou pensar' sem pressão nem recuo",
+            "Fechou com avanço real e consolidação explícita",
+          ],
+          nivel: "avancado",
+        },
+      },
+      {
+        id: "followup-adocao",
+        titulo: "Follow-up e Progressão da Adoção",
+        descricao:
+          "A venda acontece entre as visitas: o follow-up que cumpre o combinado, mede a experiência inicial e sobe o cliente degrau a degrau até a advocacy.",
+        tipo: "hard",
+        duracaoMin: 30,
+        objetivos: [
+          "Executar follow-up sistemático de todo compromisso obtido",
+          "Gerenciar a experiência inicial do cliente (onboarding do produto)",
+          "Planejar a progressão: de experimentador a adotante, de adotante a advogado",
+        ],
+        licoes: [
+          {
+            titulo: "O follow-up que constrói confiança",
+            conteudo: [
+              "Regra de ouro: todo compromisso vira follow-up agendado no ato — 'combinado, volto dia 15 para ver como foram os primeiros pacientes'.",
+              "A experiência inicial decide a adoção: um problema não endereçado nas primeiras semanas devolve o cliente ao degrau anterior — esteja presente nesse período.",
+              "Follow-up tem pauta: resultado do combinado, dificuldades, ajuste de rota — não é 'visita de cortesia'.",
+              "Cumprir o prometido no prazo é o argumento de venda mais barato e mais raro do mercado.",
+            ],
+          },
+          {
+            titulo: "Subindo a escada até a advocacy",
+            conteudo: [
+              "Experimentador → adotante: amplie perfis de uso com base na experiência positiva ('funcionou no perfil X; o perfil Y tem a mesma indicação...').",
+              "Adotante → advogado: envolva em atividades (depoimento em reunião, case, referência para colegas) — advocacy pede convite, não acontece sozinha.",
+              "Advogado é ativo estratégico e exige manutenção: informação em primeira mão, reconhecimento e nunca o dar por garantido.",
+              "Queda de degrau é sinal precoce de concorrência ou problema: investigue no primeiro sintoma, não no terceiro ciclo.",
+            ],
+          },
+        ],
+        cenarioAvatar: {
+          titulo: "Follow-up de experiência inicial com problema",
+          persona:
+            "Cliente que aceitou testar o produto no último ciclo e teve uma experiência mista: dois casos ótimos e um problema operacional irritante",
+          contexto:
+            "Visita de follow-up do compromisso. Se o problema não for bem tratado, o cliente volta ao produto anterior; se for, vira adotante.",
+          objetivo:
+            "Conduzir o follow-up: celebrar o que funcionou, tratar o problema com plano concreto e ampliar o compromisso para o próximo degrau.",
+          desafios: [
+            "O avatar abre pelo problema, irritado",
+            "O avatar generaliza ('isso sempre acontece com produto novo')",
+            "O avatar só amplia o uso se o plano de correção for específico",
+          ],
+          criteriosAvaliacao: [
+            "Tratou o problema com plano, prazo e responsável",
+            "Resgatou os casos de sucesso sem minimizar o problema",
+            "Impediu a generalização com fatos",
+            "Ampliou o compromisso para novos perfis de uso",
+          ],
+          nivel: "intermediario",
+        },
+      },
+    ],
+  },
+
+  // ─────────────────────────────────────────────────────────────
+  // 8. SOFT SKILLS TRANSVERSAIS
   // ─────────────────────────────────────────────────────────────
   {
     id: "softskills",

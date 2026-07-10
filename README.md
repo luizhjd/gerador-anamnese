@@ -11,10 +11,12 @@ Plataforma de treinamento para representantes da indústria farmacêutica, com t
 | Trilha | Função | Módulos |
 | --- | --- | --- |
 | Fundamentos da Indústria Farmacêutica | Todas as funções | 5 |
+| Representante Rx — Visita Médica | Consultórios / Prescritores | 6 |
 | Representante de PDV | Ponto de Venda / Trade | 6 |
 | Representante Hospitalar | Área Hospitalar / Institucional | 5 |
 | MSL — Medical Science Liaison | Medical Affairs / Campo Científico | 5 |
 | Gerente Médico | Medical Affairs / Liderança | 5 |
+| Selling Skills | Todas as funções comerciais | 6 |
 | Soft Skills Transversais | Todas as funções | 5 |
 
 Cada módulo traz objetivos de aprendizagem, lições estruturadas e um **cenário de simulação com avatar** (persona, contexto, objetivo, desafios e critérios de avaliação), exportável em JSON pelos botões "Copiar cenário" e "Baixar .json" na página do módulo — pronto para plugar na área de avatares de treinamento TribeMD.
