@@ -1,7 +1,8 @@
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/NotFound";
-import { Route, Switch } from "wouter";
+import { Route, Router as WouterRouter, Switch } from "wouter";
+import { useHashLocation } from "wouter/use-hash-location";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import CompetenciasPage from "./pages/CompetenciasPage";
@@ -11,7 +12,7 @@ import ModuloPage from "./pages/ModuloPage";
 import TrilhaPage from "./pages/TrilhaPage";
 
 function Router() {
-  return (
+  const rotas = (
     <Switch>
       <Route path={"/"} component={Dashboard} />
       <Route path={"/trilha/:trilhaId"} component={TrilhaPage} />
@@ -24,6 +25,13 @@ function Router() {
       <Route component={NotFound} />
     </Switch>
   );
+
+  // Builds estáticos (previews/artifacts) usam roteamento por hash,
+  // que funciona em qualquer host sem configuração de servidor.
+  if (import.meta.env.VITE_HASH_ROUTING) {
+    return <WouterRouter hook={useHashLocation}>{rotas}</WouterRouter>;
+  }
+  return rotas;
 }
 
 // NOTE: About Theme
