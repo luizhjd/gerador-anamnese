@@ -1,20 +1,37 @@
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/NotFound";
-import { Route, Switch } from "wouter";
+import { Route, Router as WouterRouter, Switch } from "wouter";
+import { useHashLocation } from "wouter/use-hash-location";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
+import CompetenciasPage from "./pages/CompetenciasPage";
+import Dashboard from "./pages/Dashboard";
 import Home from "./pages/Home";
+import ModuloPage from "./pages/ModuloPage";
+import TrilhaPage from "./pages/TrilhaPage";
 
 function Router() {
-  return (
+  const rotas = (
     <Switch>
-      <Route path={"/"} component={Home} />
+      <Route path={"/"} component={Dashboard} />
+      <Route path={"/trilha/:trilhaId"} component={TrilhaPage} />
+      <Route path={"/trilha/:trilhaId/modulo/:moduloId"} component={ModuloPage} />
+      <Route path={"/competencias"} component={CompetenciasPage} />
+      {/* Gerador de anamnese original, preservado */}
+      <Route path={"/anamnese"} component={Home} />
       <Route path={"/404"} component={NotFound} />
       {/* Final fallback route */}
       <Route component={NotFound} />
     </Switch>
   );
+
+  // Builds estáticos (previews/artifacts) usam roteamento por hash,
+  // que funciona em qualquer host sem configuração de servidor.
+  if (import.meta.env.VITE_HASH_ROUTING) {
+    return <WouterRouter hook={useHashLocation}>{rotas}</WouterRouter>;
+  }
+  return rotas;
 }
 
 // NOTE: About Theme
